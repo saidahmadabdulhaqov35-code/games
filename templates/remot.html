@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+  <!-- video section start -->
+  <div class="testimonial_section layout_padding">
+    <div class="container">
+      <h1 class="testimonial_text">{{testimonial.name}}</h1>
+      <p class="ipsum_text">{{testimonial.text}}</p>
+      <div class="testimonial_section_2">
+        <div class="box_main">
+          <div class="quote_icon"><img src="{{testimonial.img.url}}"></div>
+          <p class="dolor_text">{{testimonial.comments}}</p>
+          <div class="client_main">
+            <div class="client_left">
+              <div class="images_5"><img src="{% static 'images/img5.png' %}"></div>
+            </div>
+            <div class="client_right">
+              <h1 class="sandy_text">Sandy Delex</h1>
+              <p class="sandy_text_1">Reprehenderit</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="see_main">
+        <div class="see_bt"><a href="#">See More</a></div>
+      </div>
+    </div>
+  </div>
+  <!-- video section end -->
+{% endblock content %}
